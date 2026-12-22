@@ -1,0 +1,87 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python bytecode and native extensions
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging and builds
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Tests, coverage, type checkers and linters
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+logs/
+*.tmp
+*.bak
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# RAG data: uploaded files and vector stores
+/assets/files/
+/src/assets/files/
+/uploads/
+chroma_db/
+.chroma/
+qdrant_storage/
+qdrant_db/
+faiss_index/
+*.faiss
+
+# Downloaded model weights
+*.gguf
+*.safetensors
+.cache/
+
+# Docker overrides and local volumes
+docker-compose.override.yml
+/docker/volumes/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
